@@ -1,0 +1,42 @@
+{
+  "20251214_192818": {
+    "timestamp": "2025-12-14T19:28:18.291115",
+    "description": "IDS Models trained on NSL-KDD with GPU acceleration",
+    "models": {
+      "RandomForest": {
+        "path": "saved_models/RandomForest_20251214_192818.pkl",
+        "filename": "RandomForest_20251214_192818.pkl",
+        "size_kb": 6011.966796875
+      },
+      "GradientBoosting": {
+        "path": "saved_models/GradientBoosting_20251214_192818.pkl",
+        "filename": "GradientBoosting_20251214_192818.pkl",
+        "size_kb": 134.498046875
+      },
+      "AdaBoost": {
+        "path": "saved_models/AdaBoost_20251214_192818.pkl",
+        "filename": "AdaBoost_20251214_192818.pkl",
+        "size_kb": 55.3232421875
+      },
+      "SVM": {
+        "path": "saved_models/SVM_20251214_192818.pkl",
+        "filename": "SVM_20251214_192818.pkl",
+        "size_kb": 1432.6806640625
+      },
+      "MLP": {
+        "path": "saved_models/MLP_20251214_192818.pkl",
+        "filename": "MLP_20251214_192818.pkl",
+        "size_kb": 226.3076171875
+      }
+    },
+    "scaler": {
+      "path": "saved_models/scaler_20251214_192818.pkl",
+      "filename": "scaler_20251214_192818.pkl"
+    },
+    "features": {
+      "path": "saved_models/features_20251214_192818.json",
+      "filename": "features_20251214_192818.json",
+      "num_features": 41
+    }
+  }
+}
